@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories</title>
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href='https://fonts.googleapis.com/css?family=Inika' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+   
+
+.category-section {
+    width: 80%;
+    margin: auto;
+    padding: 40px 0;
+}
+
+.title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* CARD */
+.card {
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+}
+
+.card img {
+    width: 350px;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.p-name {
+    margin: 8px 0;
+    font-weight: bold;
+    font-size: 24px;
+}
+.star{
+    display: flex;
+}
+
+.buy-btn {
+    background: #2ecc71;
+    padding: 7px 14px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 4px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-left: 50px;
+}
+
+.stars {
+    margin-top: 5px;
+    color: gold;
+    font-size: 18px;
+}
+
+
+.footer {
+    background: #ccff5e;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.footer-logo {
+    width: 70px;
+    margin-bottom: 10px;
+}
+
+.footer-columns {
+    display: flex;
+    gap: 60px;
+}
+
+.footer-columns h4 {
+    margin-bottom: 10px;
+}
+
+.footer-social {
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.footer-social i {
+    font-size: 22px;
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+a{
+    text-decoration: none;
+    color:black;
+}
+    </style>
+</head>
+
+<body>
+
+     <header class="navbar">
+    <div class="top">
+        <div class="logo">
+            <img src="171.png" alt="logo">
+            <h2>Tech Company</h2>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search For">
+            <a href="products.html"><i class="fa fa-magnifying-glass"></i></a>
+        </div>
+
+        <div class="nav-icons">
+            <a href="cart"><i class="fa fa-cart-shopping"></i></a>
+            <i class="fa fa-bell"></i>
+            <a href="register.html"><button class="register-btn">Register</button></a>
+        </div>
+    </div>
+        <div class="bottom">
+         <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Product</a>
+        <a href="services.html">Service</a>
+        <a href="contact.html">Contact</a>
+        <a href="blogs.html">Blogs</a>
+         
+    </nav>
+    </div>
+    </header>
+
+    <section class="category-section">
+
+        <h2 class="title">Categories</h2>
+
+        <div class="grid">
+
+           
+            <div class="card">
+                <a href="brand.html"><img src="74.png"></a>
+                <p class="p-name">Mobile · $15000</p>
+                <div class="star">
+                <button class="buy-btn">Buy Now</button>
+                <p class="stars">⭐⭐⭐⭐⭐</p></div>
+            </div>
+
+            
+            <div class="card">
+                <a href="brand.html"><img src="75.png"></a>
+                <p class="p-name">Laptop · $15000</p>
+                <div class="star">
+                <button class="buy-btn">Buy Now</button>
+                <p class="stars">⭐⭐⭐⭐⭐</p></div>
+            </div>
+
+           
+            <div class="card">
+                <a href="brand.html"><img src="76.png"></a>
+                <p class="p-name">Tablet · $12000</p>
+                <div class="star">
+                <button class="buy-btn">Buy Now</button>
+                <p class="stars">⭐⭐⭐⭐⭐</p></div>
+            </div>
+
+            
+            <div class="card">
+                <a href="brand.html"><img src="75.png"></a>
+                <p class="p-name">Laptop · $12000</p>
+                <div class="star">
+                <button class="buy-btn">Buy Now</button>
+                
+                <p class="stars">⭐⭐⭐⭐⭐</p></div>
+            </div>
+
+           
+            <div class="card">
+                <img src="77.png">
+                <a href="brand.html"><p class="p-name">Headphones · $15000</p></a>
+                <div class="star">
+                <button class="buy-btn">Buy Now</button>
+                <p class="stars">⭐⭐⭐⭐⭐</p></div>
+            </div>
+
+            
+            <div class="card">
+                <a href="brand.html"><img src="129.png"></a>
+                <p class="p-name">Refrigerator · $15000</p>
+                <div class="star">
+                <button class="buy-btn">Buy Now</button>
+                <p class="stars">⭐⭐⭐⭐⭐</p></div>
+            </div>
+
+            
+            <div class="card">
+                <img src="79.png">
+                <p class="p-name">Washing Machine · $15000</p>
+                <div class="star">
+                <button class="buy-btn">Buy Now</button>
+                <p class="stars">⭐⭐⭐⭐⭐</p></div>
+            </div>
+
+            
+            <div class="card">
+                <img src="81.png">
+                <p class="p-name">Watch · $12000</p>
+                <div class="star">
+                <button class="buy-btn">Buy Now</button>
+                <p class="stars">⭐⭐⭐⭐⭐</p></div>
+            </div>
+
+            
+            <div class="card">
+                <img src="82.png">
+                <p class="p-name">Game Mouse · $15000</p>
+                <div class="star">
+                <button class="buy-btn">Buy Now</button>
+                <p class="stars">⭐⭐⭐⭐⭐</p></div>
+            </div>
+
+            
+            <div class="card">
+                <img src="83.png">
+                <p class="p-name">Bluetooth Speaker · $15000</p>
+                <div class="star">
+                <button class="buy-btn">Buy Now</button>
+                <p class="stars">⭐⭐⭐⭐⭐</p></div>
+            </div>
+
+            
+            <div class="card">
+                <img src="84.png">
+                <p class="p-name">Microwave · $15000</p>
+                <div class="star">
+                <button class="buy-btn">Buy Now</button>
+                <p class="stars">⭐⭐⭐⭐⭐</p></div>
+            </div>
+
+            
+            <div class="card">
+                <img src="85.png">
+                <p class="p-name">Coffee Maker · $15000</p>
+                <div class="star">
+                <button class="buy-btn">Buy Now</button>
+                <p class="stars">⭐⭐⭐⭐⭐</p></div>
+            </div>
+
+            
+            <div class="card">
+                <img src="86.png">
+                <p class="p-name">Blender · $15000</p>
+                <div class="star">
+                <button class="buy-btn">Buy Now</button>
+                <p class="stars">⭐⭐⭐⭐⭐</p></div>
+            </div>
+
+            
+            <div class="card">
+                <img src="87.png">
+                <p class="p-name">Cooler · $15000</p>
+                <div class="star">
+                <button class="buy-btn">Buy Now</button>
+                <p class="stars">⭐⭐⭐⭐⭐</p></div>
+            </div>
+
+            
+            <div class="card">
+                <img src="89.png">
+                <p class="p-name">Big Bluetooth · $15000</p>
+                <div class="star">
+                <button class="buy-btn">Buy Now</button>
+                <p class="stars">⭐⭐⭐⭐⭐</p></div>
+            </div>
+
+            
+            <div class="card">
+                <img src="88.png">
+                <p class="p-name">Power Bank · $15000</p>
+                <div class="star">
+                <button class="buy-btn">Buy Now</button>
+                <p class="stars">⭐⭐⭐⭐⭐</p></div>
+            </div>
+
+            
+            <div class="card">
+                <img src="78.png">
+                <p class="p-name">Air Pods · $15000</p>
+                <div class="star">
+                <button class="buy-btn">Buy Now</button>
+                <p class="stars">⭐⭐⭐⭐⭐</p></div>
+            </div>
+
+            
+            <div class="card">
+                <img src="90.png">
+                <p class="p-name">CCTV Camera · $15000</p>
+                <div class="star">
+                <button class="buy-btn">Buy Now</button>
+                <p class="stars">⭐⭐⭐⭐⭐</p></div>
+            </div>
+
+            
+
+        </div>
+
+    </section>
+
+<footer class="footer">
+       
+
+        <div class="footer-left">
+            <img src="170.png" class="footer-logo">
+            <h3>Tech Company</h3>
+        </div>
+
+        <div class="footer-icons">
+        <div class="footer-columns">
+
+            <div>
+                <h4>Company</h4>
+                <p>About Us</p>
+                <p>Help Center</p>
+                <p>Write Review</p>
+                <p>Services</p>
+            </div>
+
+            <div>
+                <h4>Support</h4>
+                <p>Help Center</p>
+                <p>Contact</p>
+                <p>Feedback</p>
+            </div>
+
+            <div>
+                <h4>Links</h4>
+                <p>Smartwatch</p>
+                <p>Fitness</p>
+                <p>Accessories</p>
+            </div>
+
+            <div>
+                <h4>Contact Us</h4>
+                <p><i class="fa fa-phone" style="font-size:24px"></i> +91 8765479054</p>
+                <p><i class="fa fa-envelope" style="font-size:24px"></i> wear21000@gmail.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-social">
+            <i class="fab fa-google"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook"></i>
+        </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,168 @@
+   
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inika';
+}
+
+body {
+    background: #ffffff;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    background: #DC9AF2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 60px;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+   
+    align-items: center;
+}
+
+.logo h2{
+    font-size: 32px;
+}
+.logo img {
+    width: 100px;
+   
+}
+
+.top{
+    display: flex;
+    
+}
+.bottom{
+    display:flex;
+
+}
+.search-box {
+    position: relative;
+}
+
+.search-box input {
+    width: 600px;
+    height:60px;
+    padding: 30px 25px;
+    border-radius: 5px;
+    font-size: 30px;
+    border: 1px solid #ccc;
+}
+
+.search-box i {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    font-size: 34px;
+}
+
+.nav-icons i {
+    font-size: 32px;
+    margin: 0 10px;
+}
+
+.register-btn {
+    background: #25c557;
+    border: none;
+    padding: 8px 16px;
+   
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 30px;
+}
+
+.menu {
+    display: flex;
+    margin-left: 250px;
+    justify-content: center;
+    background: #d79bf3;
+    padding-bottom: 30px;
+    gap: 40px;
+}
+
+.menu a {
+    color: black;
+    font-weight: bold;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+
+
+.footer {
+    background: #DCFF16;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+
+}
+
+.footer-left {
+    text-align: center;
+}
+
+.footer-logo {
+    width: 70px;
+    margin-bottom: 10px;
+    /* margin-right: 100px; */
+}
+
+.footer-columns {
+    margin-left: 50px;
+    display: flex;
+    gap: 100px;
+     line-height: 30px;
+    font-size: 20px;
+}
+
+.footer-columns h4 {
+    margin-bottom: 10px;
+}
+
+.footer-social {
+    text-align: center;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.footer-social i {
+    font-size: 26px;
+    margin: 0 10px;
+}
+
+.footer-icons{
+    display:flex;
+    flex-direction:column;
+}
+
+a{
+    text-decoration: none;
+    color:black;
+}
+
+@media(max-width: 900px) {
+    .footer-columns,.navbar,.menu,.top{
+        flex-direction: column;
+        font-size: 18px;
+    }
+    .search-box input {
+    width: 200px;
+    height:30px;
+    padding: 30px 25px;
+    border-radius: 5px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+}
+
+}
+
+

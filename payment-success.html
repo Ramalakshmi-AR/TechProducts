@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment Success</title>
+<link rel="stylesheet" href="style.css">
+<link href='https://fonts.googleapis.com/css?family=Inika' rel='stylesheet'>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", serif;
+}
+
+body {
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Main Card */
+.success-box {
+    width: 420px;
+    background: #f3f3f3;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 2px 4px 8px rgba(0,0,0,0.15);
+}
+
+/* Green Tick */
+.tick {
+    width: 90px;
+    height: 90px;
+    background: #0baa31;
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+    border-radius: 50%;
+    margin: 0 auto 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Heading */
+h2 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+/* Message */
+.msg {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Details Box */
+.details {
+    background: #e1dfdf;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+/* Button */
+.btn {
+    width: 100%;
+    background: #0baa31;
+    color: white;
+    padding: 12px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+    </style>
+</head>
+<body>
+
+<div class="success-box">
+
+    <div class="tick">&#10004;</div>
+
+    <h2>Payment Successful</h2>
+
+    <p class="msg">Your payment has been processed successfully.</p>
+
+    <div class="details">
+        <p><strong>Order ID:</strong> #987654</p>
+        <p><strong>Amount Paid:</strong> ₹ 86000</p>
+        <p><strong>Status:</strong> Completed</p>
+    </div>
+
+    <a href="delivery.html"><button class="btn">Continue</button></a>
+
+</div>
+
+</body>
+</html>

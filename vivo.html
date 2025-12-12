@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivo Brands</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link href='https://fonts.googleapis.com/css?family=Inika' rel='stylesheet'>
+    <style>
+       
+
+.brands {
+    padding: 40px 6%;
+}
+
+.brands h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* GRID SETTINGS */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* PRODUCT CARD */
+.product-card {
+    background: #d7d5d5;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.product-img {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 10px;
+    border-radius: 50%;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.product-img img {
+    width: 100%;
+}
+
+/* Rating */
+.rating {
+    color: gold;
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.star{
+    display:flex;
+    justify-content: space-between;
+
+}
+/* Price Row */
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.cart-btn {
+    background: #ffd800;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.price {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Color Circles */
+.colors {
+    margin-top: 8px;
+   
+}
+
+.circle {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0 3px;
+    align-self:self-end;
+}
+
+.c1 { background: #5c5cff; }
+.c2 { background: #ffa5a5; }
+.c3 { background: #4e4e4e; }
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .product-card {
+        padding: 15px;
+    }
+}
+
+        </style>
+</head>
+<body>
+     <header class="navbar">
+    <div class="top">
+        <div class="logo">
+            <img src="171.png" alt="logo">
+            <h2>Tech Company</h2>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search For">
+            <a href="products.html"><i class="fa fa-magnifying-glass"></i></a>
+        </div>
+
+        <div class="nav-icons">
+            <a href="cart"><i class="fa fa-cart-shopping"></i></a>
+            <i class="fa fa-bell"></i>
+            <a href="register.html"><button class="register-btn">Register</button></a>
+        </div>
+    </div>
+        <div class="bottom">
+         <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Product</a>
+        <a href="services.html">Service</a>
+        <a href="contact.html">Contact</a>
+        <a href="blogs.html">Blogs</a>
+         
+    </nav>
+    </div>
+    </header>
+
+<section class="brands">
+    <h2>Vivo Brands</h2>
+
+    <div class="product-grid">
+
+        
+        <div class="product-card">
+            <div class="product-img">
+                <img src="17.png" alt="">
+            </div>
+            <div class="star">
+            <h3>Vivo Y300</h3>
+
+            <div class="rating">★★★★★</div></div>
+
+            <div class="price-row">
+                <button class="cart-btn">Add To Cart</button>
+                <span class="price">$39999</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c1"></span>
+                
+                <span class="circle c3"></span>
+            </div>
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="26.png" alt="">
+            </div>
+            <div class="star">
+            <h3>Vivo Y39</h3>
+            <div class="rating">★★★★★</div></div>
+            <div class="price-row">
+                <button class="cart-btn">Add To Cart</button>
+                <span class="price">$19000</span>
+            </div>
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+            </div>
+        </div>
+
+        
+        <div class="product-card">
+            <div class="product-img">
+                <img src="57.png" alt="">
+            </div>
+            <div class="star">
+            <h3>Vivo Y300</h3>
+
+            <div class="rating">★★★★★</div></div>
+
+            <div class="price-row">
+                <button class="cart-btn">Add To Cart</button>
+                <span class="price">$39999</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+            </div>
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="58.png" alt="">
+            </div>
+            <div class="star">
+            <h3>Vivo Y39</h3>
+            <div class="rating">★★★★★</div></div>
+            <div class="price-row">
+                <a href="payment.html"><button class="cart-btn">Add To Cart</button></a>
+                <span class="price">$19000</span>
+            </div>
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                
+            </div>
+        </div>
+
+
+
+        <div class="product-card">
+            <div class="product-img">
+                <img src="32.png" alt="">
+            </div>
+<div class="star">
+            <h3>Vivo Y300</h3>
+
+            <div class="rating">★★★★★</div></div>
+
+            <div class="price-row">
+                <a href="payment.html"><button class="cart-btn">Add To Cart</button></a>
+                <span class="price">$39999</span>
+            </div>
+
+            <div class="colors">
+                
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+            </div>
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="30.png" alt="">
+            </div>
+            <div class="star">
+            <h3>Vivo Y39</h3>
+            <div class="rating">★★★★★</div></div>
+            <div class="price-row">
+                <a href="payment.html"><button class="cart-btn">Add To Cart</button></a>
+                <span class="price">$19000</span>
+            </div>
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+            </div>
+        </div>
+
+
+
+        <div class="product-card">
+            <div class="product-img">
+                <img src="31.png" alt="">
+            </div>
+<div class="star">
+            <h3>Vivo Y300</h3>
+
+            <div class="rating">★★★★★</div></div>
+
+            <div class="price-row">
+                <a href="payment.html"><button class="cart-btn">Add To Cart</button></a>
+                <span class="price">$39999</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+            </div>
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="32.png" alt="">
+            </div>
+            <div class="star">
+            <h3>Vivo Y39</h3>
+            <div class="rating">★★★★★</div></div>
+            <div class="price-row">
+                <button class="cart-btn">Add To Cart</button>
+                <span class="price">$19000</span>
+            </div>
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                
+            </div>
+        </div>
+
+
+
+        <div class="product-card">
+            <div class="product-img">
+                <img src="33.png" alt="">
+            </div>
+<div class="star">
+            <h3>Vivo Y300</h3>
+
+            <div class="rating">★★★★★</div></div>
+
+            <div class="price-row">
+                <button class="cart-btn">Add To Cart</button>
+                <span class="price">$39999</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+            </div>
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="34.png" alt="">
+            </div>
+            <div class="star">
+            <h3>Vivo Y39</h3>
+            <div class="rating">★★★★★</div></div>
+            <div class="price-row">
+                <button class="cart-btn">Add To Cart</button>
+                <span class="price">$19000</span>
+            </div>
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+            </div>
+        </div>
+
+
+
+        <div class="product-card">
+            <div class="product-img">
+                <img src="35.png" alt="">
+            </div>
+<div class="star">
+            <h3>Vivo Y300</h3>
+
+            <div class="rating">★★★★★</div></div>
+
+            <div class="price-row">
+                <button class="cart-btn">Add To Cart</button>
+                <span class="price">$39999</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+            </div>
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="36.png" alt="">
+            </div>
+            <div class="star">
+            <h3>Vivo Y39</h3>
+            <div class="rating">★★★★★</div></div>
+            <div class="price-row">
+                <button class="cart-btn">Add To Cart</button>
+                <span class="price">$19000</span>
+            </div>
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+            </div>
+        </div>
+
+
+
+        <div class="product-card">
+            <div class="product-img">
+                <img src="37.png" alt="">
+            </div>
+<div class="star">
+            <h3>Vivo Y300</h3>
+
+            <div class="rating">★★★★★</div></div>
+
+            <div class="price-row">
+                <button class="cart-btn">Add To Cart</button>
+                <span class="price">$39999</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+            </div>
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="38.png" alt="">
+            </div>
+            <div class="star">
+            <h3>Vivo Y39</h3>
+            <div class="rating">★★★★★</div></div>
+            <div class="price-row">
+                <button class="cart-btn">Add To Cart</button>
+                <span class="price">$19000</span>
+            </div>
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+            </div>
+        </div>
+
+
+
+        <div class="product-card">
+            <div class="product-img">
+                <img src="39.png" alt="">
+            </div>
+<div class="star">
+            <h3>Vivo Y300</h3>
+
+            <div class="rating">★★★★★</div></div>
+
+            <div class="price-row">
+                <button class="cart-btn">Add To Cart</button>
+                <span class="price">$39999</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+            </div>
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="40.png" alt="">
+            </div>
+            <div class="star">
+            <h3>Vivo Y39</h3>
+            <div class="rating">★★★★★</div></div>
+            <div class="price-row">
+                <button class="cart-btn">Add To Cart</button>
+                <span class="price">$19000</span>
+            </div>
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+            </div>
+        </div>
+
+
+    </div>
+</section>
+<footer class="footer">
+
+        <div class="footer-left">
+            <img src="170.png" class="footer-logo">
+            <h3>Tech Company</h3>
+        </div>
+
+        <div class="footer-icons">
+        <div class="footer-columns">
+
+            <div>
+                <h4>Company</h4>
+                <p>About Us</p>
+                <p>Help Center</p>
+                <p>Write Review</p>
+                <p>Services</p>
+            </div>
+
+            <div>
+                <h4>Support</h4>
+                <p>Help Center</p>
+                <p>Contact</p>
+                <p>Feedback</p>
+            </div>
+
+            <div>
+                <h4>Links</h4>
+                <p>Smartwatch</p>
+                <p>Fitness</p>
+                <p>Accessories</p>
+            </div>
+
+            <div>
+                <h4>Contact Us</h4>
+                <p><i class="fa fa-phone" style="font-size:24px"></i> +91 8765479054</p>
+                <p><i class="fa fa-envelope" style="font-size:24px"></i> wear21000@gmail.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-social">
+            <i class="fab fa-google"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook"></i>
+        </div>
+        </div>
+    </footer>
+
+</body>
+</html>

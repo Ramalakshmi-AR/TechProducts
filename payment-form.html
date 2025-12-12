@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Form</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href='https://fonts.googleapis.com/css?family=Inika' rel='stylesheet'>
+    <style>
+       
+
+.container {
+    width: 500px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Input Boxes */
+.input-box, .textarea-box {
+    background: #d9d9d9;
+    padding: 18px;
+    border-radius: 6px;
+    width: 100%;
+    margin-bottom: 25px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.textarea-box {
+    height: 150px;
+}
+
+/* Payment Title */
+.payment-title {
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.title-line {
+    width: 120px;
+    height: 2px;
+    background: black;
+    margin: 5px auto 30px auto;
+}
+
+/* Payment Icons Section */
+.payment-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Each Payment Method */
+.pay-method {
+    text-align: center;
+}
+
+.pay-method img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+/* Small Arrow Under Google Pay */
+.arrow-line {
+    width: 50px;
+    height: 2px;
+    background: black;
+    margin: 5px auto 0 auto;
+}
+
+        </style>
+</head>
+<body>
+
+     <header class="navbar">
+    <div class="top">
+        <div class="logo">
+            <img src="171.png" alt="logo">
+            <h2>Tech Company</h2>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search For">
+            <a href="products.html"><i class="fa fa-magnifying-glass"></i></a>
+        </div>
+
+       <div class="nav-icons">
+            <a href="cart"><i class="fa fa-cart-shopping"></i></a>
+            <i class="fa fa-bell"></i>
+            <a href="register.html"><button class="register-btn">Register</button></a>
+        </div>
+    </div>
+        <div class="bottom">
+         <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Product</a>
+        <a href="services.html">Service</a>
+        <a href="contact.html">Contact</a>
+        <a href="blogs.html">Blogs</a>
+         
+    </nav>
+    </div>
+    </header>
+
+<div class="container">
+
+    <!-- Full Name -->
+    <div class="input-box">
+        <label>Full Name</label>
+    </div>
+
+    <!-- Contact No -->
+    <div class="input-box">
+        <label>Contact No</label>
+    </div>
+
+    <!-- Address -->
+    <div class="textarea-box">
+        <label>Address</label>
+    </div>
+
+    <!-- Payment Title -->
+    <h3 class="payment-title">Payment Method</h3>
+
+    <!-- Arrow Under Title -->
+    <div class="title-line"></div>
+
+    <!-- Payment Icons Section -->
+    <div class="payment-section">
+
+        <div class="pay-method">
+            <a href="delivery.html"><img src="27.png" alt="GPay"></a>
+            
+            <div class="arrow-line"></div>
+        </div>
+
+        <div class="pay-method">
+            <a href="delivery.html"><img src="28.png" alt="PhonePe"></a>
+            
+        </div>
+
+        <div class="pay-method">
+           <a href="phone-offers.html"> <img src="156.png" alt="Card Pay"></a>
+           
+        </div>
+
+    </div>
+
+</div>
+<footer class="footer">
+
+        <div class="footer-left">
+            <img src="170.png" class="footer-logo">
+            <h3>Tech Company</h3>
+        </div>
+
+        <div class="footer-icons">
+        <div class="footer-columns">
+
+            <div>
+                <h4>Company</h4>
+                <p>About Us</p>
+                <p>Help Center</p>
+                <p>Write Review</p>
+                <p>Services</p>
+            </div>
+
+            <div>
+                <h4>Support</h4>
+                <p>Help Center</p>
+                <p>Contact</p>
+                <p>Feedback</p>
+            </div>
+
+            <div>
+                <h4>Links</h4>
+                <p>Smartwatch</p>
+                <p>Fitness</p>
+                <p>Accessories</p>
+            </div>
+
+            <div>
+                <h4>Contact Us</h4>
+                <p><i class="fa fa-phone" style="font-size:24px"></i> +91 8765479054</p>
+                <p><i class="fa fa-envelope" style="font-size:24px"></i> wear21000@gmail.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-social">
+            <i class="fab fa-google"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook"></i>
+        </div>
+        </div>
+    </footer>
+
+</body>
+</html>

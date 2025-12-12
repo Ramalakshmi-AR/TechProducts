@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oppo Brands</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href='https://fonts.googleapis.com/css?family=Inika' rel='stylesheet'>
+    <style>
+        
+
+.brands {
+    padding: 60px 5%;
+}
+
+.brands h2 {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 35px;
+}
+
+.product-card {
+    background: #e5e5e5;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+
+.product-img {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.product-img img {
+    width: 100%;
+    height: auto;
+}
+
+
+.product-card h3 {
+    margin: 15px 0 5px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.star{
+    display: flex;
+    justify-content: space-between;
+}
+
+.rating {
+    color: gold;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10px;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.cart-btn {
+    background: #ffd800;
+    color: black;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+.colors {
+    margin-top: 10px;
+}
+
+.circle {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0 4px;
+}
+
+.c-brown { background: #4d3b38; }
+.c-dark { background: #333; }
+.c-teal { background: #4ab4b4; }
+.c-grey { background: #999; }
+.c-blue { background: #557baa; }
+.c-black { background: #000; }
+.c-pink { background: #ffb6c1; }
+
+
+@media (max-width: 600px) {
+    .brands h2 {
+        font-size: 32px;
+    }
+}
+
+        </style>
+</head>
+<body>
+ <header class="navbar">
+    <div class="top">
+        <div class="logo">
+            <img src="171.png" alt="logo">
+            <h2>Tech Company</h2>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search For">
+           <a href="products.html"><i class="fa fa-magnifying-glass"></i></a>
+        </div>
+
+       <div class="nav-icons">
+            <a href="cart"><i class="fa fa-cart-shopping"></i></a>
+            <i class="fa fa-bell"></i>
+            <a href="register.html"><button class="register-btn">Register</button></a>
+        </div>
+    </div>
+        <div class="bottom">
+         <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Product</a>
+        <a href="services.html">Service</a>
+        <a href="contact.html">Contact</a>
+        <a href="blogs.html">Blogs</a>
+         
+    </nav>
+    </div>
+    </header><br>
+<section class="brands">
+    <h2>Oppo Brands</h2>
+
+    <div class="product-grid">
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="41.png" alt="">
+            </div>
+            <div class="star">
+            <h3>Oppo K13</h3>
+
+            <div class="rating">★★★★☆</div></div>
+
+            <div class="price-row">
+                <a href="payment.html"><button class="cart-btn">Add To Card</button></a>
+                <span class="price">$18500</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c-brown"></span>
+                <span class="circle c-dark"></span>
+                <span class="circle c-teal"></span>
+            </div>
+        </div>
+
+        
+        <div class="product-card">
+            <div class="product-img">
+                <img src="42.png" alt="">
+            </div>
+<div class="star">
+            <h3>Oppo F29</h3>
+
+            <div class="rating">★★★★★</div></div>
+
+            <div class="price-row">
+                <a href="payment.html"><button class="cart-btn">Add To Card</button></a>
+                <span class="price">$25998</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c-grey"></span>
+                <span class="circle c-blue"></span>
+            </div>
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="43.png" alt="">
+            </div>
+<div class="star">
+            <h3>Oppo Reno14</h3>
+
+            <div class="rating">★★★★★</div></div>
+
+            <div class="price-row">
+                <a href="payment.html"><button class="cart-btn">Add To Card</button></a>
+                <span class="price">$38000</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c-black"></span>
+                <span class="circle c-teal"></span>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-img">
+                <img src="44.png" alt="">
+            </div>
+<div class="star">
+            <h3>Oppo A5 Pro</h3>
+
+            <div class="rating">★★★★☆</div></div>
+
+            <div class="price-row">
+                <a href="payment.html"><button class="cart-btn">Add To Card</button></a>
+                <span class="price">$20000</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c-pink"></span>
+                <span class="circle c-blue"></span>
+                <span class="circle c-black"></span>
+            </div>
+        </div>
+
+
+
+
+        <div class="product-card">
+            <div class="product-img">
+                <img src="45.png" alt="">
+            </div>
+            <div class="star">
+            <h3>Oppo K13</h3>
+
+            <div class="rating">★★★★☆</div></div>
+
+            <div class="price-row">
+               <a href="payment.html"> <button class="cart-btn">Add To Card</button></a>
+                <span class="price">$18500</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c-brown"></span>
+                <span class="circle c-dark"></span>
+                <span class="circle c-teal"></span>
+            </div>
+        </div>
+
+        
+        <div class="product-card">
+            <div class="product-img">
+                <img src="46.png" alt="">
+            </div>
+<div class="star">
+            <h3>Oppo F29</h3>
+
+            <div class="rating">★★★★★</div></div>
+
+            <div class="price-row">
+                <button class="cart-btn">Add To Card</button>
+                <span class="price">$25998</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c-grey"></span>
+                <span class="circle c-blue"></span>
+            </div>
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="47.png" alt="">
+            </div>
+<div class="star">
+            <h3>Oppo Reno14</h3>
+
+            <div class="rating">★★★★★</div></div>
+
+            <div class="price-row">
+                <button class="cart-btn">Add To Card</button>
+                <span class="price">$38000</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c-black"></span>
+                <span class="circle c-teal"></span>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-img">
+                <img src="48.png" alt="">
+            </div>
+<div class="star">
+            <h3>Oppo A5 Pro</h3>
+
+            <div class="rating">★★★★☆</div></div>
+
+            <div class="price-row">
+                <button class="cart-btn">Add To Card</button>
+                <span class="price">$20000</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c-pink"></span>
+                <span class="circle c-blue"></span>
+                <span class="circle c-black"></span>
+            </div>
+        </div>
+
+
+
+
+        <div class="product-card">
+            <div class="product-img">
+                <img src="49.png" alt="">
+            </div>
+            <div class="star">
+            <h3>Oppo K13</h3>
+
+            <div class="rating">★★★★☆</div></div>
+
+            <div class="price-row">
+                <button class="cart-btn">Add To Card</button>
+                <span class="price">$18500</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c-brown"></span>
+                <span class="circle c-dark"></span>
+                <span class="circle c-teal"></span>
+            </div>
+        </div>
+
+        
+        <div class="product-card">
+            <div class="product-img">
+                <img src="50.png" alt="">
+            </div>
+<div class="star">
+            <h3>Oppo F29</h3>
+
+            <div class="rating">★★★★★</div></div>
+
+            <div class="price-row">
+                <button class="cart-btn">Add To Card</button>
+                <span class="price">$25998</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c-grey"></span>
+                <span class="circle c-blue"></span>
+            </div>
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="51.png" alt="">
+            </div>
+<div class="star">
+            <h3>Oppo Reno14</h3>
+
+            <div class="rating">★★★★★</div></div>
+
+            <div class="price-row">
+                <button class="cart-btn">Add To Card</button>
+                <span class="price">$38000</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c-black"></span>
+                <span class="circle c-teal"></span>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-img">
+                <img src="52.png" alt="">
+            </div>
+<div class="star">
+            <h3>Oppo A5 Pro</h3>
+
+            <div class="rating">★★★★☆</div></div>
+
+            <div class="price-row">
+                <button class="cart-btn">Add To Card</button>
+                <span class="price">$20000</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c-pink"></span>
+                <span class="circle c-blue"></span>
+                <span class="circle c-black"></span>
+            </div>
+        </div>
+
+
+
+
+
+        <div class="product-card">
+            <div class="product-img">
+                <img src="53.png" alt="">
+            </div>
+            <div class="star">
+            <h3>Oppo K13</h3>
+
+            <div class="rating">★★★★☆</div></div>
+
+            <div class="price-row">
+                <button class="cart-btn">Add To Card</button>
+                <span class="price">$18500</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c-brown"></span>
+                <span class="circle c-dark"></span>
+                <span class="circle c-teal"></span>
+            </div>
+        </div>
+
+        
+        <div class="product-card">
+            <div class="product-img">
+                <img src="54.png" alt="">
+            </div>
+<div class="star">
+            <h3>Oppo F29</h3>
+
+            <div class="rating">★★★★★</div></div>
+
+            <div class="price-row">
+                <button class="cart-btn">Add To Card</button>
+                <span class="price">$25998</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c-grey"></span>
+                <span class="circle c-blue"></span>
+            </div>
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="55.png" alt="">
+            </div>
+<div class="star">
+            <h3>Oppo Reno14</h3>
+
+            <div class="rating">★★★★★</div></div>
+
+            <div class="price-row">
+                <button class="cart-btn">Add To Card</button>
+                <span class="price">$38000</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c-black"></span>
+                <span class="circle c-teal"></span>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-img">
+                <img src="56.png" alt="">
+            </div>
+<div class="star">
+            <h3>Oppo A5 Pro</h3>
+
+            <div class="rating">★★★★☆</div></div>
+
+            <div class="price-row">
+                <button class="cart-btn">Add To Card</button>
+                <span class="price">$20000</span>
+            </div>
+
+            <div class="colors">
+                <span class="circle c-pink"></span>
+                <span class="circle c-blue"></span>
+                <span class="circle c-black"></span>
+            </div>
+        </div>
+
+
+    </div>
+</section>
+
+
+<footer class="footer">
+
+        <div class="footer-left">
+            <img src="170.png" class="footer-logo">
+            <h3>Tech Company</h3>
+        </div>
+
+        <div class="footer-icons">
+        <div class="footer-columns">
+
+            <div>
+                <h4>Company</h4>
+                <p>About Us</p>
+                <p>Help Center</p>
+                <p>Write Review</p>
+                <p>Services</p>
+            </div>
+
+            <div>
+                <h4>Support</h4>
+                <p>Help Center</p>
+                <p>Contact</p>
+                <p>Feedback</p>
+            </div>
+
+            <div>
+                <h4>Links</h4>
+                <p>Smartwatch</p>
+                <p>Fitness</p>
+                <p>Accessories</p>
+            </div>
+
+            <div>
+                <h4>Contact Us</h4>
+                <p><i class="fa fa-phone" style="font-size:24px"></i> +91 8765479054</p>
+                <p><i class="fa fa-envelope" style="font-size:24px"></i> wear21000@gmail.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-social">
+            <i class="fab fa-google"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook"></i>
+        </div>
+        </div>
+    </footer>
+
+</body>
+</html>

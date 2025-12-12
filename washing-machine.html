@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Washing Machines</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link href='https://fonts.googleapis.com/css?family=Inika' rel='stylesheet'>
+    <style>
+        
+.main-title {
+    text-align: center;
+    font-size: 40px;
+    margin-top: 20px;
+}
+
+.brand-section {
+    margin: 40px 6%;
+}
+
+.brand-section h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+/* Row with 2 cards */
+.product-row {
+    width:80%;
+    margin-left: 100px;
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    margin-bottom: 40px;
+}
+
+/* Product Card */
+.product-card {
+    background: #e4e4e4;
+    width: 260px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+    font-size: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+/* Product Image */
+.product-img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    background: white;
+    border-radius: 10px;
+}
+
+/* Type Label */
+.type {
+    margin: 10px 0 5px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Price + Button Row */
+.bottom-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.btn {
+    background: #ffd800;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Colors */
+.colors {
+    margin-top: 8px;
+}
+
+.dot {
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+/* Color Variants */
+.blue { background: #3aa6ff; }
+.grey { background: #555; }
+.teal { background: #3cb6a5; }
+.brown { background: #6b4b3a; }
+.red { background: #c92020; }
+
+        </style>
+</head>
+<body>
+
+     <header class="navbar">
+    <div class="top">
+        <div class="logo">
+            <img src="171.png" alt="logo">
+            <h2>Tech Company</h2>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search For">
+            <a href="products.html"><i class="fa fa-magnifying-glass"></i></a>
+        </div>
+
+       <div class="nav-icons">
+            <a href="cart"><i class="fa fa-cart-shopping"></i></a>
+            <i class="fa fa-bell"></i>
+            <a href="register.html"><button class="register-btn">Register</button></a>
+        </div>
+    </div>
+        <div class="bottom">
+         <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Product</a>
+        <a href="services.html">Service</a>
+        <a href="contact.html">Contact</a>
+        <a href="blogs.html">Blogs</a>
+         
+    </nav>
+    </div>
+    </header>
+
+<h1 class="main-title">Washing Machine</h1>
+
+<!-- ------------------------------------- -->
+<!-- SAMSUNG -->
+<!-- ------------------------------------- -->
+<section class="brand-section">
+    <h2>Samsung</h2>
+
+    <div class="product-row">
+
+        <!-- Card 1 -->
+        <div class="product-card">
+            <img src="115.png" class="product-img">
+            <p class="type">Front Load</p>
+            <div class="bottom-row">
+                <span class="price">$28000</span>
+                <button class="btn">Add To Card</button>
+            </div>
+            <div class="colors">
+                <span class="dot blue"></span>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="product-card">
+            <img src="116.png" class="product-img">
+            <p class="type">Top Load</p>
+            <div class="bottom-row">
+                <span class="price">$30000</span>
+                <button class="btn">Add To Card</button>
+            </div>
+            <div class="colors">
+                <span class="dot brown"></span>
+                <span class="dot teal"></span>
+                <span class="dot grey"></span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ------------------------------------- -->
+<!-- OLG -->
+<!-- ------------------------------------- -->
+<section class="brand-section">
+    <h2>OLG</h2>
+
+    <div class="product-row">
+        
+        <!-- Card 1 -->
+        <div class="product-card">
+            <img src="155.png" class="product-img">
+            <p class="type">Front Load</p>
+            <div class="bottom-row">
+                <span class="price">$28990</span>
+                <button class="btn">Add To Card</button>
+            </div>
+            <div class="colors">
+                <span class="dot blue"></span>
+                <span class="dot brown"></span>
+                <span class="dot teal"></span>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="product-card">
+            <img src="154.png" class="product-img">
+            <p class="type">Top Load</p>
+            <div class="bottom-row">
+                <span class="price">$32990</span>
+                <button class="btn">Add To Card</button>
+            </div>
+            <div class="colors">
+                <span class="dot brown"></span>
+                <span class="dot teal"></span>
+                <span class="dot grey"></span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ------------------------------------- -->
+<!-- Whirlpool -->
+<!-- ------------------------------------- -->
+<section class="brand-section">
+    <h2>Whirlpool</h2>
+
+    <div class="product-row">
+        
+        <div class="product-card">
+            <img src="169.png" class="product-img">
+            <p class="type">Front Load</p>
+            <div class="bottom-row">
+                <span class="price">$34500</span>
+                <button class="btn">Add To Card</button>
+            </div>
+            <div class="colors">
+                <span class="dot blue"></span>
+                <span class="dot brown"></span>
+                <span class="dot teal"></span>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="157.png" class="product-img">
+            <p class="type">Top Load</p>
+            <div class="bottom-row">
+                <span class="price">$38990</span>
+                <button class="btn">Add To Card</button>
+            </div>
+            <div class="colors">
+                <span class="dot red"></span>
+                <span class="dot teal"></span>
+                <span class="dot grey"></span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ------------------------------------- -->
+<!-- Panasonic -->
+<!-- ------------------------------------- -->
+<section class="brand-section">
+    <h2>Panasonic</h2>
+
+    <div class="product-row">
+        
+        <div class="product-card">
+            <img src="127.png" class="product-img">
+            <p class="type">Front Load</p>
+            <div class="bottom-row">
+                <span class="price">$28990</span>
+                <button class="btn">Add To Card</button>
+            </div>
+            <div class="colors">
+                <span class="dot blue"></span>
+                <span class="dot brown"></span>
+                <span class="dot teal"></span>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="158.png" class="product-img">
+            <p class="type">Top Load</p>
+            <div class="bottom-row">
+                <span class="price">$29990</span>
+                <button class="btn">Add To Card</button>
+            </div>
+            <div class="colors">
+                <span class="dot grey"></span>
+                <span class="dot brown"></span>
+                <span class="dot teal"></span>
+            </div>
+        </div>
+
+    </div>
+</section>
+<footer class="footer">
+
+        <div class="footer-left">
+            <img src="170.png" class="footer-logo">
+            <h3>Tech Company</h3>
+        </div>
+
+        <div class="footer-icons">
+        <div class="footer-columns">
+
+            <div>
+                <h4>Company</h4>
+                <p>About Us</p>
+                <p>Help Center</p>
+                <p>Write Review</p>
+                <p>Services</p>
+            </div>
+
+            <div>
+                <h4>Support</h4>
+                <p>Help Center</p>
+                <p>Contact</p>
+                <p>Feedback</p>
+            </div>
+
+            <div>
+                <h4>Links</h4>
+                <p>Smartwatch</p>
+                <p>Fitness</p>
+                <p>Accessories</p>
+            </div>
+
+            <div>
+                <h4>Contact Us</h4>
+                <p><i class="fa fa-phone" style="font-size:24px"></i> +91 8765479054</p>
+                <p><i class="fa fa-envelope" style="font-size:24px"></i> wear21000@gmail.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-social">
+            <i class="fab fa-google"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook"></i>
+        </div>
+        </div>
+    </footer>
+
+</body>
+</html>

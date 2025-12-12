@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivo Brands</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link href='https://fonts.googleapis.com/css?family=Inika' rel='stylesheet'>
+    <style>
+        
+
+.brands {
+    padding: 40px 6%;
+}
+
+h1{
+    font-size: 42px;
+}
+.brands h2 {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* GRID SETTINGS */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* PRODUCT CARD */
+.product-card {
+    background: #d7d5d5;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.product-img {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.product-img img {
+    width: 100%;
+}
+
+/* Rating */
+.rating {
+    color: gold;
+    font-size: 22px;
+    margin: 5px 0;
+}
+
+.star{
+    display:flex;
+    justify-content: space-between;
+
+}
+/* Price Row */
+.price-row {
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0;
+}
+
+.cart-btn {
+    background: #ffd800;
+    border: none;
+    padding: 4px 4px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.price {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* Color Circles */
+.colors {
+    margin-top: 8px;
+   
+}
+
+.circle {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0 3px;
+    align-self:self-end;
+}
+
+.c1 { background: #5e5e5f; }
+.c2 { background: #7bcee4; }
+.c3 { background: #dc5fb4; }
+.c4 { background: #628aed; }
+.c5 { background: #295153; }
+.c6 { background: #c15fe5; }
+.c7 { background: #64ceb9; }
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .product-card {
+        padding: 15px;
+    }
+}
+
+        </style>
+</head>
+<body>
+
+     <header class="navbar">
+    <div class="top">
+        <div class="logo">
+            <img src="171.png" alt="logo">
+            <h2>Tech Company</h2>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search For">
+            <a href="products.html"><i class="fa fa-magnifying-glass"></i></a>
+        </div>
+
+        <div class="nav-icons">
+            <a href="cart"><i class="fa fa-cart-shopping"></i></a>
+            <i class="fa fa-bell"></i>
+            <a href="register.html"><button class="register-btn">Register</button></a>
+        </div>
+    </div>
+        <div class="bottom">
+         <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Product</a>
+        <a href="services.html">Service</a>
+        <a href="contact.html">Contact</a>
+        <a href="blogs.html">Blogs</a>
+         
+    </nav>
+    </div>
+    </header><br>
+  <center><h1>Refrigerator</h1></center>
+
+<section class="brands">
+    <h2>Samsung</h2><br>
+
+    <div class="product-grid">
+
+        
+        <div class="product-card">
+            <div class="product-img">
+                <img src="140.png" alt="">
+            </div>
+            <h3>Single Door</h3>
+            <div class="star">
+                 <div class="price-row">
+            <span class="price">$14000</span>
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+            </div></div>
+            <button class="cart-btn">Add To Cart</button>
+            </div>           
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="141.png" alt="">
+            </div>
+            
+            <h3>Double door</h3>
+              <div class="star">
+                 <div class="price-row">
+            <span class="price">$25000</span>
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+            </div></div>
+            <button class="cart-btn">Add To Cart</button>
+            </div>  
+        </div>
+
+        
+        <div class="product-card">
+            <div class="product-img">
+                <img src="142.png" alt="">
+            </div>
+            
+            <h3>3 door</h3>
+
+            <div class="star">
+                 <div class="price-row">
+            <span class="price">$43000</span>
+            <div class="colors">
+                <span class="circle c5"></span>
+                <span class="circle c6"></span>
+                <span class="circle c7"></span>
+            </div></div>
+            <button class="cart-btn">Add To Cart</button>
+            </div>  
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="143.png" alt="">
+            </div>
+            
+            <h3>4 door
+            </h3>
+             <div class="star">
+                 <div class="price-row">
+            <span class="price">$94000</span>
+            <div class="colors">
+                <span class="circle c4"></span>
+                <span class="circle c5"></span>
+                <span class="circle c6"></span>
+            </div></div>
+            <button class="cart-btn">Add To Cart</button>
+            </div>  
+        </div>
+    </div><br>
+
+
+
+    <h2>OLG</h2><br>
+
+    <div class="product-grid">
+
+        
+        <div class="product-card">
+            <div class="product-img">
+                <img src="140.png" alt="">
+            </div>
+            <h3>Single Door</h3>
+            <div class="star">
+                 <div class="price-row">
+            <span class="price">$12000</span>
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c6"></span>
+                <span class="circle c7"></span>
+            </div></div>
+            <button class="cart-btn">Add To Cart</button>
+            </div>           
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="144.png" alt="">
+            </div>
+            
+            <h3>Double door</h3>
+              <div class="star">
+                 <div class="price-row">
+            <span class="price">$29000</span>
+            <div class="colors">
+                <span class="circle c3"></span>
+                <span class="circle c4"></span>
+                <span class="circle c5"></span>
+            </div></div>
+            <button class="cart-btn">Add To Cart</button>
+            </div>  
+        </div>
+
+        
+        <div class="product-card">
+            <div class="product-img">
+                <img src="145.png" alt="">
+            </div>
+            
+            <h3>3 door</h3>
+
+            <div class="star">
+                 <div class="price-row">
+            <span class="price">$44000</span>
+            <div class="colors">
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+                <span class="circle c4"></span>
+            </div></div>
+            <button class="cart-btn">Add To Cart</button>
+            </div>  
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="146.png" alt="">
+            </div>
+            
+            <h3>4 door
+            </h3>
+             <div class="star">
+                 <div class="price-row">
+            <span class="price">$92000</span>
+            <div class="colors">
+                <span class="circle c7"></span>
+                <span class="circle c6"></span>
+                <span class="circle c5"></span>
+            </div></div>
+            <button class="cart-btn">Add To Cart</button>
+            </div>  
+        </div>
+    </div><br>
+
+
+    <h2>Whirlpool</h2><br>
+
+    <div class="product-grid">
+
+        
+        <div class="product-card">
+            <div class="product-img">
+                <img src="147.png" alt="">
+            </div>
+            <h3>Single Door</h3>
+            <div class="star">
+                 <div class="price-row">
+            <span class="price">$13400</span>
+            <div class="colors">
+                <span class="circle c6"></span>
+                <span class="circle c4"></span>
+                <span class="circle c5"></span>
+            </div></div>
+            <button class="cart-btn">Add To Cart</button>
+            </div>           
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="148.png" alt="">
+            </div>
+            
+            <h3>Double door</h3>
+              <div class="star">
+                 <div class="price-row">
+            <span class="price">$26000</span>
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c7"></span>
+                <span class="circle c5"></span>
+            </div></div>
+            <button class="cart-btn">Add To Cart</button>
+            </div>  
+        </div>
+
+        
+        <div class="product-card">
+            <div class="product-img">
+                <img src="149.png" alt="">
+            </div>
+            
+            <h3>3 door</h3>
+
+            <div class="star">
+                 <div class="price-row">
+            <span class="price">$41000</span>
+            <div class="colors">
+                <span class="circle c7"></span>
+                <span class="circle c2"></span>
+                <span class="circle c4"></span>
+            </div></div>
+            <button class="cart-btn">Add To Cart</button>
+            </div>  
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="150.png" alt="">
+            </div>
+            
+            <h3>4 door
+            </h3>
+             <div class="star">
+                 <div class="price-row">
+            <span class="price">$82000</span>
+            <div class="colors">
+                <span class="circle c4"></span>
+                <span class="circle c3"></span>
+                <span class="circle c6"></span>
+            </div></div>
+            <button class="cart-btn">Add To Cart</button>
+            </div>  
+        </div>
+    </div><br>
+
+
+    <h2>Panasonic</h2><br>
+
+    <div class="product-grid">
+
+        
+        <div class="product-card">
+            <div class="product-img">
+                <img src="151.png" alt="">
+            </div>
+            <h3>Single Door</h3>
+            <div class="star">
+                 <div class="price-row">
+            <span class="price">$11500</span>
+            <div class="colors">
+                <span class="circle c5"></span>
+                <span class="circle c4"></span>
+                <span class="circle c1"></span>
+            </div></div>
+            <button class="cart-btn">Add To Cart</button>
+            </div>           
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="152.png" alt="">
+            </div>
+            
+            <h3>Double door</h3>
+              <div class="star">
+                 <div class="price-row">
+            <span class="price">$29000</span>
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+            </div></div>
+            <button class="cart-btn">Add To Cart</button>
+            </div>  
+        </div>
+
+        
+        <div class="product-card">
+            <div class="product-img">
+                <img src="153.png" alt="">
+            </div>
+            
+            <h3>3 door</h3>
+
+            <div class="star">
+                 <div class="price-row">
+            <span class="price">$44000</span>
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+            </div></div>
+            <button class="cart-btn">Add To Cart</button>
+            </div>  
+        </div>
+
+       
+        <div class="product-card">
+            <div class="product-img">
+                <img src="146.png" alt="">
+            </div>
+            
+            <h3>4 door
+            </h3>
+             <div class="star">
+                 <div class="price-row">
+            <span class="price">$97000</span>
+            <div class="colors">
+                <span class="circle c1"></span>
+                <span class="circle c2"></span>
+                <span class="circle c3"></span>
+            </div></div>
+            <button class="cart-btn">Add To Cart</button>
+            </div>  
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+
+        <div class="footer-left">
+            <img src="170.png" class="footer-logo">
+            <h3>Tech Company</h3>
+        </div>
+
+        <div class="footer-icons">
+        <div class="footer-columns">
+
+            <div>
+                <h4>Company</h4>
+                <p>About Us</p>
+                <p>Help Center</p>
+                <p>Write Review</p>
+                <p>Services</p>
+            </div>
+
+            <div>
+                <h4>Support</h4>
+                <p>Help Center</p>
+                <p>Contact</p>
+                <p>Feedback</p>
+            </div>
+
+            <div>
+                <h4>Links</h4>
+                <p>Smartwatch</p>
+                <p>Fitness</p>
+                <p>Accessories</p>
+            </div>
+
+            <div>
+                <h4>Contact Us</h4>
+                <p><i class="fa fa-phone" style="font-size:24px"></i> +91 8765479054</p>
+                <p><i class="fa fa-envelope" style="font-size:24px"></i> wear21000@gmail.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-social">
+            <i class="fab fa-google"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook"></i>
+        </div>
+        </div>
+    </footer>
+</body>
+</html>

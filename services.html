@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service</title>
+   <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link href='https://fonts.googleapis.com/css?family=Inika' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    
+/* NAVBAR */
+.navbar {
+    background: #d79cf7;
+    display: flex;
+    align-items: center;
+    padding: 12px 40px;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo img {
+    width: 45px;
+}
+
+.search-bar {
+    position: relative;
+}
+
+.search-bar input {
+    padding: 7px 35px 7px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.search-bar i {
+    position: absolute;
+    right: 10px;
+    top: 8px;
+}
+
+.nav-links a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+}
+
+.nav-links .active {
+    font-weight: bold;
+}
+
+.register-btn {
+    background: #10d410;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* PAGE TITLE */
+.service-section {
+    width: 70%;
+    margin: auto;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.main-title {
+    font-size: 62px;
+    font-weight: 700;
+}
+
+.subtitle {
+    margin-top: -5px;
+    margin-bottom: 40px;
+    font-size: 34;
+    font-size:34 ;
+}
+
+/* SERVICE BOXES */
+.service-box {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 22px;
+    font-size: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    margin-bottom: 25px;
+}
+
+.service-icon {
+    width: 150px;
+}
+
+.purple { background: #e8b0f6; }
+.orange { background: #ffbc63; }
+.blue   { background: #9ee8e8; }
+.pink   { background: #ffcccc; }
+
+/* FOOTER */
+.footer {
+    background: #e3ff4c;
+    margin-top: 50px;
+    padding: 40px 50px;
+}
+
+.footer-main {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-logo {
+    width: 70px;
+}
+
+.footer-columns {
+    display: flex;
+    gap: 70px;
+}
+
+.col h4 {
+    margin-bottom: 10px;
+}
+
+.footer-social {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.footer-social i {
+    font-size: 22px;
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px) {
+    .service-box {
+        flex-direction: column;
+        text-align: left;
+    }
+
+    .footer-main {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+@media(max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+ <header class="navbar">
+    <div class="top">
+        <div class="logo">
+            <img src="171.png" alt="logo">
+            <h2>Tech Company</h2>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search For">
+            <a href="products.html"><i class="fa fa-magnifying-glass"></i></a>
+        </div>
+
+        <div class="nav-icons">
+            <a href="cart"><i class="fa fa-cart-shopping"></i></a>
+            <i class="fa fa-bell"></i>
+            <a href="register.html"><button class="register-btn">Register</button></a>
+        </div>
+    </div>
+        <div class="bottom">
+         <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Product</a>
+        <a href="services.html">Service</a>
+        <a href="contact.html">Contact</a>
+        <a href="blogs.html">Blogs</a>
+         
+    </nav>
+    </div>
+    </header>
+
+<!-- MAIN CONTENT -->
+<section class="service-section">
+
+    <h1 class="main-title">Service</h1>
+    <p class="subtitle" style="font-size: 32px;">We Provide More Than High - Tech Product</p>
+
+    <!-- SERVICE 1 -->
+    <div class="service-box purple">
+        <img src="21.png" class="service-icon">
+        <div>
+            <h2>Life Time Guarantee</h2>
+            <ol>
+                <li>Lifetime software security updates</li>
+                <li>Free repair for manufacturing defects in electrical parts</li>
+                <li>Free technician visits for qualified issues</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SERVICE 2 -->
+    <div class="service-box orange">
+        <img src="18.png" class="service-icon">
+        <div>
+            <h2>Good Price</h2>
+            <p>
+                Looking for the best deals on gadgets and appliances?  
+                You can rely on us! We’ve got you covered with high-performance tech at budget-friendly prices!
+            </p>
+        </div>
+    </div>
+
+    <!-- SERVICE 3 -->
+    <div class="service-box blue">
+        <img src="19.png" class="service-icon">
+        <div>
+            <h2>Free Software updates</h2>
+            <ol>
+                <li>Regular security patches & performance boosts</li>
+                <li>Stay up-to-date with the latest AI cooling algorithm</li>
+                <li>Improved wash cycle optimization</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SERVICE 4 -->
+    <div class="service-box pink">
+        <img src="20.png" class="service-icon">
+        <div>
+            <h2>24/7 Support System</h2>
+            <p>
+                We don’t just sell technology — we stand by it.  
+                Our Support System ensures long-term assistance across your entire smart home ecosystem.
+            </p>
+        </div>
+    </div>
+
+</section>
+
+
+
+<footer class="footer">
+
+        <div class="footer-left">
+            <img src="170.png" class="footer-logo">
+            <h3>Tech Company</h3>
+        </div>
+
+        <div class="footer-icons">
+        <div class="footer-columns">
+
+            <div>
+                <h4>Company</h4>
+                <p>About Us</p>
+                <p>Help Center</p>
+                <p>Write Review</p>
+                <p>Services</p>
+            </div>
+
+            <div>
+                <h4>Support</h4>
+                <p>Help Center</p>
+                <p>Contact</p>
+                <p>Feedback</p>
+            </div>
+
+            <div>
+                <h4>Links</h4>
+                <p>Smartwatch</p>
+                <p>Fitness</p>
+                <p>Accessories</p>
+            </div>
+
+            <div>
+                <h4>Contact Us</h4>
+                <p><i class="fa fa-phone" style="font-size:24px"></i> +91 8765479054</p>
+                <p><i class="fa fa-envelope" style="font-size:24px"></i> wear21000@gmail.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-social">
+            <i class="fab fa-google"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook"></i>
+        </div>
+        </div>
+    </footer>
+</body>
+</html>
